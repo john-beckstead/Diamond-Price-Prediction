@@ -12,7 +12,7 @@ DATABRICKS_HOST = "https://dbc-acdc78b8-1dcc.cloud.databricks.com"
 SERVING_ENDPOINT_NAME = "diamond_price_prediction"
 # Replace with your Databricks Personal Access Token (PAT)
 # WARNING: In a production app, use Databricks Secrets or another secure method.
-DATABRICKS_TOKEN = "dapi4827ad668d0f619715018692239e9092"
+DATABRICKS_TOKEN = "dapid08f8bb6383899b63fc9695d6c7fb4d1"
 
 # Construct the full invocation URL
 URL = f"{DATABRICKS_HOST}/serving-endpoints/{SERVING_ENDPOINT_NAME}/invocations"
